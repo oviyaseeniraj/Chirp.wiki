@@ -1,3 +1,5 @@
+Mostly train of thought notes from Will's obsidian page about Chirp
+
 ## Strategy
 The Radar Pipeline is broken somewhere and is giving inaccurate values. To debug this we can build an experiment where a person, relatively in the clear (that being in a space with relatively little other objects) will walk toward the radar. From that we will capture: multiple sets of raw samples, 
 
